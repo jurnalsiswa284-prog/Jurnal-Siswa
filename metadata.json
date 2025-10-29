@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Jurnal Siswa SMP",
+  "description": "An application for students to log daily activities, reflections, and moods, with oversight from teachers and administrators. Features include attendance, automated notifications, and statistical reports.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
